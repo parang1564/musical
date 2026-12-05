@@ -7,6 +7,7 @@ import './mahagonny.css';
 const FIRST_TICKET_LINK = "https://x.com/m_mahagonny/status/2102578699191394393?s=20";
 const SECOND_TICKET_LINK = "https://x.com/m_mahagonny/status/2107637035645149509?s=20";
 const THIRD_TICKET_LINK = "https://x.com/m_mahagonny/status/2118207144067760380?a=MszsxAgSJnXlfeu3tnk&s=20";
+const FOURTH_TICKET_LINK = "https://x.com/m_mahagonny/status/2125943485664760243?a=9vPUxjHruigrr3uMZ9c&s=20";
 const PROFILE1_LINK = "https://x.com/m_mahagonny/status/2097853005722943604?s=20";
 const PROFILE2_LINK = "https://x.com/m_mahagonny/status/2105123865794101315?s=20";
 const REVISIT_BENEFIT_LINK = "https://x.com/m_mahagonny/status/2100842809024823529?s=20";
@@ -58,7 +59,7 @@ const formatTimeSimple = (timeStr) => {
 
 const getEventForDate = (dateStr) => null;
 
-// 📅 마하고니 전체 스케줄 데이터 (11월 ~ 12월)
+// 📅 마하고니 전체 스케줄 데이터 (1차~4차 티켓팅 전체: ID 1 ~ 98)
 const defaultInitialData = [
   { id: 1, month: 11, date: "11.03", day: "화", time: "20:00", actor1: "최재웅", actor2: "이율", chorus: ["김한결", "마이삭", "★", "최민경", "박민주"], seat: "", cardTarget: 1 },
   { id: 2, month: 11, date: "11.04", day: "수", time: "20:00", actor1: "이진혁", actor2: "이종석", chorus: ["♠", "마이삭", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
@@ -100,7 +101,7 @@ const defaultInitialData = [
   { id: 38, month: 11, date: "11.29", day: "일", time: "18:00", actor1: "임예진", actor2: "이지연", chorus: ["♠", "마이삭", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
   { id: 39, month: 12, date: "12.01", day: "화", time: "20:00", actor1: "선한국", actor2: "이종석", chorus: ["김한결", "마이삭", "★", "최민경", "박민주"], seat: "", cardTarget: 1 },
   { id: 40, month: 12, date: "12.02", day: "수", time: "16:00", actor1: "임예진", actor2: "이지연", chorus: ["김한결", "♣", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
-  { id: 41, month: 12, date: "12.02", day: "수", time: "20:00", actor1: "이진혁", actor2: "온주완", chorus: ["김한결", "마이삭", "한비", "최민경", "◆"], seat: "", cardTarget: 1 },
+  { id: 41, month: 12, date: "12.02", day: "수", time: "20:00", actor1: "이진혁", actor2: "온주완", chorus: ["김한결", "♣", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
   { id: 42, month: 12, date: "12.03", day: "목", time: "20:00", actor1: "선한국", actor2: "정민", chorus: ["김한결", "마이삭", "★", "최민경", "박민주"], seat: "", cardTarget: 1 },
   { id: 43, month: 12, date: "12.04", day: "금", time: "16:00", actor1: "이진혁", actor2: "이종석", chorus: ["김한결", "마이삭", "한비", "♥", "박민주"], seat: "", cardTarget: 1 },
   { id: 44, month: 12, date: "12.04", day: "금", time: "20:00", actor1: "임예진", actor2: "이지연", chorus: ["김한결", "마이삭", "한비", "♥", "박민주"], seat: "", cardTarget: 1 },
@@ -110,34 +111,54 @@ const defaultInitialData = [
   { id: 48, month: 12, date: "12.06", day: "일", time: "18:00", actor1: "김찬종", actor2: "이율", chorus: ["♠", "마이삭", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
   { id: 49, month: 12, date: "12.08", day: "화", time: "20:00", actor1: "임예진", actor2: "이지연", chorus: ["김한결", "마이삭", "♠", "최민경", "박민주"], seat: "", cardTarget: 1 },
   { id: 50, month: 12, date: "12.09", day: "수", time: "16:00", actor1: "선한국", actor2: "온주완", chorus: ["김한결", "마이삭", "한비", "최민경"], seat: "", cardTarget: 1 },
-  { id: 51, month: 12, date: "12.09", day: "수", time: "20:00", actor1: "이진혁", actor2: "이종석", chorus: ["김한결", "마이삭", "한비", "최민경", "◆"], seat: "", cardTarget: 1 },
+  { id: 51, month: 12, date: "12.09", day: "수", time: "20:00", actor1: "이진혁", actor2: "이석준", chorus: ["김한결", "마이삭", "한비", "최민경"], seat: "", cardTarget: 1 },
   { id: 52, month: 12, date: "12.10", day: "목", time: "16:00", actor1: "최재웅", actor2: "이율", chorus: ["김한결", "♣", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
   { id: 53, month: 12, date: "12.10", day: "목", time: "20:00", actor1: "김찬종", actor2: "온주완", chorus: ["김한결", "♣", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
   { id: 54, month: 12, date: "12.11", day: "금", time: "20:00", actor1: "선한국", actor2: "정민", chorus: ["♠", "마이삭", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
   { id: 55, month: 12, date: "12.12", day: "토", time: "15:00", actor1: "김찬종", actor2: "이율", chorus: ["김한결", "마이삭", "♠", "최민경", "박민주"], seat: "", cardTarget: 1 },
-  { id: 56, month: 12, date: "12.12", day: "토", time: "19:00", actor1: "최재웅", actor2: "이종석", chorus: ["김한결", "마이삭", "♠", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 56, month: 12, date: "12.12", day: "토", time: "19:00", actor1: "최재웅", actor2: "이석준", chorus: ["김한결", "마이삭", "♠", "최민경", "박민주"], seat: "", cardTarget: 1 },
   { id: 57, month: 12, date: "12.13", day: "일", time: "14:00", actor1: "임예진", actor2: "이지연", chorus: ["김한결", "마이삭", "한비", "♥", "박민주"], seat: "", cardTarget: 1 },
   { id: 58, month: 12, date: "12.13", day: "일", time: "18:00", actor1: "이진혁", actor2: "정민", chorus: ["김한결", "마이삭", "한비", "♥", "박민주"], seat: "", cardTarget: 1 },
-  { id: 59, month: 12, date: "12.15", day: "화", time: "20:00", actor1: "최재웅", actor2: "이종석", chorus: ["김한결", "마이삭", "♠", "최민경"], seat: "", cardTarget: 1 },
-  { id: 60, month: 12, date: "12.16", day: "수", time: "16:00", actor1: "김찬종", actor2: "온주완", chorus: ["김한결", "마이삭", "한비", "♥", "박민주"], seat: "", cardTarget: 1 },
-  { id: 61, month: 12, date: "12.16", day: "수", time: "20:00", actor1: "이진혁", actor2: "이율", chorus: ["김한결", "마이삭", "한비", "♥", "박민주"], seat: "", cardTarget: 1 },
+  { id: 59, month: 12, date: "12.15", day: "화", time: "20:00", actor1: "최재웅", actor2: "이석준", chorus: ["김한결", "마이삭", "♠", "최민경"], seat: "", cardTarget: 1 },
+  { id: 60, month: 12, date: "12.16", day: "수", time: "16:00", actor1: "김찬종", actor2: "온주완", chorus: ["김한결", "마이삭", "한비", "♥"], seat: "", cardTarget: 1 },
+  { id: 61, month: 12, date: "12.16", day: "수", time: "20:00", actor1: "이진혁", actor2: "이율", chorus: ["김한결", "마이삭", "한비", "♥"], seat: "", cardTarget: 1 },
   { id: 62, month: 12, date: "12.17", day: "목", time: "16:00", actor1: "선한국", actor2: "정민", chorus: ["김한결", "마이삭", "한비", "최민경"], seat: "", cardTarget: 1 },
   { id: 63, month: 12, date: "12.17", day: "목", time: "20:00", actor1: "임예진", actor2: "이지연", chorus: ["김한결", "마이삭", "한비", "최민경"], seat: "", cardTarget: 1 },
   { id: 64, month: 12, date: "12.18", day: "금", time: "20:00", actor1: "최재웅", actor2: "이율", chorus: ["♠", "마이삭", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
-  { id: 65, month: 12, date: "12.19", day: "토", time: "15:00", actor1: "이진혁", actor2: "이종석", chorus: ["김한결", "♣", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 65, month: 12, date: "12.19", day: "토", time: "15:00", actor1: "이진혁", actor2: "이석준", chorus: ["김한결", "♣", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
   { id: 66, month: 12, date: "12.19", day: "토", time: "19:00", actor1: "김찬종", actor2: "정민", chorus: ["김한결", "♣", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
   { id: 67, month: 12, date: "12.20", day: "일", time: "14:00", actor1: "선한국", actor2: "온주완", chorus: ["김한결", "마이삭", "한비", "최민경"], seat: "", cardTarget: 1 },
   { id: 68, month: 12, date: "12.20", day: "일", time: "18:00", actor1: "임예진", actor2: "이지연", chorus: ["김한결", "마이삭", "한비", "최민경"], seat: "", cardTarget: 1 },
   { id: 69, month: 12, date: "12.22", day: "화", time: "20:00", actor1: "이진혁", actor2: "정민", chorus: ["김한결", "마이삭", "한비", "♥", "박민주"], seat: "", cardTarget: 1 },
   { id: 70, month: 12, date: "12.23", day: "수", time: "16:00", actor1: "최재웅", actor2: "이율", chorus: ["김한결", "마이삭", "한비", "최민경"], seat: "", cardTarget: 1 },
-  { id: 71, month: 12, date: "12.23", day: "수", time: "20:00", actor1: "임예진", actor2: "이종석", chorus: ["김한결", "마이삭", "한비"], seat: "", cardTarget: 1 },
+  { id: 71, month: 12, date: "12.23", day: "수", time: "20:00", actor1: "임예진", actor2: "이석준", chorus: ["김한결", "마이삭", "한비"], seat: "", cardTarget: 1 },
   { id: 72, month: 12, date: "12.24", day: "목", time: "20:00", actor1: "선한국", actor2: "이지연", chorus: ["김한결", "♠", "최민경", "박민주"], seat: "", cardTarget: 1 },
   { id: 73, month: 12, date: "12.25", day: "금", time: "14:00", actor1: "임예진", actor2: "온주완", chorus: ["김한결", "마이삭", "한비", "♥", "박민주"], seat: "", cardTarget: 1 },
   { id: 74, month: 12, date: "12.25", day: "금", time: "18:00", actor1: "김찬종", actor2: "이율", chorus: ["김한결", "마이삭", "한비", "♥"], seat: "", cardTarget: 1 },
   { id: 75, month: 12, date: "12.26", day: "토", time: "15:00", actor1: "선한국", actor2: "정민", chorus: ["♠", "마이삭", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
   { id: 76, month: 12, date: "12.26", day: "토", time: "19:00", actor1: "이진혁", actor2: "이지연", chorus: ["♠", "마이삭", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
-  { id: 77, month: 12, date: "12.27", day: "일", time: "14:00", actor1: "최재웅", actor2: "이종석", chorus: ["김한결", "♣", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
-  { id: 78, month: 12, date: "12.27", day: "일", time: "18:00", actor1: "김찬종", actor2: "온주완", chorus: ["김한결", "♣", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 }
+  { id: 77, month: 12, date: "12.27", day: "일", time: "14:00", actor1: "최재웅", actor2: "이석준", chorus: ["김한결", "♣", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 78, month: 12, date: "12.27", day: "일", time: "18:00", actor1: "김찬종", actor2: "온주완", chorus: ["김한결", "♣", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 79, month: 12, date: "12.29", day: "화", time: "20:00", actor1: "이진혁", actor2: "이종석", chorus: ["김한결", "마이삭", "한비", "최민경", "◆"], seat: "", cardTarget: 1 },
+  { id: 80, month: 12, date: "12.30", day: "수", time: "16:00", actor1: "김찬종", actor2: "온주완", chorus: ["김한결", "♣", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 81, month: 12, date: "12.30", day: "수", time: "20:00", actor1: "선한국", actor2: "정민", chorus: ["김한결", "♣", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 82, month: 12, date: "12.31", day: "목", time: "16:00", actor1: "최재웅", actor2: "이지연", chorus: ["김한결", "마이삭", "한비", "♥", "박민주"], seat: "", cardTarget: 1 },
+  { id: 83, month: 12, date: "12.31", day: "목", time: "20:00", actor1: "이진혁", actor2: "이종석", chorus: ["김한결", "마이삭", "한비", "♥", "박민주"], seat: "", cardTarget: 1 },
+  { id: 84, month: 1, date: "01.01", day: "금", time: "18:00", actor1: "임예진", actor2: "정민", chorus: ["김한결", "마이삭", "★", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 85, month: 1, date: "01.02", day: "토", time: "15:00", actor1: "최재웅", actor2: "이율", chorus: ["김한결", "마이삭", "한비", "♥", "박민주"], seat: "", cardTarget: 1 },
+  { id: 86, month: 1, date: "01.02", day: "토", time: "19:00", actor1: "임예진", actor2: "이지연", chorus: ["김한결", "마이삭", "한비", "♥", "박민주"], seat: "", cardTarget: 1 },
+  { id: 87, month: 1, date: "01.03", day: "일", time: "14:00", actor1: "김찬종", actor2: "온주완", chorus: ["♠", "마이삭", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 88, month: 1, date: "01.03", day: "일", time: "18:00", actor1: "선한국", actor2: "이율", chorus: ["♠", "마이삭", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 89, month: 1, date: "01.05", day: "화", time: "20:00", actor1: "선한국", actor2: "정민", chorus: ["김한결", "마이삭", "★", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 90, month: 1, date: "01.06", day: "수", time: "16:00", actor1: "김찬종", actor2: "이지연", chorus: ["♠", "마이삭", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 91, month: 1, date: "01.06", day: "수", time: "20:00", actor1: "이진혁", actor2: "이종석", chorus: ["♠", "마이삭", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 92, month: 1, date: "01.07", day: "목", time: "20:00", actor1: "최재웅", actor2: "온주완", chorus: ["김한결", "♣", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 93, month: 1, date: "01.08", day: "금", time: "16:00", actor1: "선한국", actor2: "이율", chorus: ["김한결", "마이삭", "한비", "최민경", "◆"], seat: "", cardTarget: 1 },
+  { id: 94, month: 1, date: "01.08", day: "금", time: "20:00", actor1: "임예진", actor2: "이지연", chorus: ["김한결", "마이삭", "한비", "최민경", "◆"], seat: "", cardTarget: 1 },
+  { id: 95, month: 1, date: "01.09", day: "토", time: "15:00", actor1: "이진혁", actor2: "정민", chorus: ["김한결", "♣", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 96, month: 1, date: "01.09", day: "토", time: "19:00", actor1: "김찬종", actor2: "이종석", chorus: ["김한결", "♣", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 97, month: 1, date: "01.10", day: "일", time: "14:00", actor1: "임예진", actor2: "이지연", chorus: ["김한결", "마이삭", "한비", "♥", "박민주"], seat: "", cardTarget: 1 },
+  { id: 98, month: 1, date: "01.10", day: "일", time: "18:00", actor1: "최재웅", actor2: "이율", chorus: ["김한결", "마이삭", "한비", "♥", "박민주"], seat: "", cardTarget: 1 }
 ];
 
 // 🪑 링크아트센터 드림1관 실제 배치도 (A~S열)
@@ -163,7 +184,7 @@ const mahagonnySeatingRows = {
   S: [1, 2, null, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, null]
 };
 
-const DB_NAME = 'MusicalSchedulerDB_Mahagonny_Production_V5';
+const DB_NAME = 'MusicalSchedulerDB_Mahagonny_Production_V7';
 const STORE_NAME = 'schedules';
 const SETTING_STORE = 'settings';
 const DB_VERSION = 1;
@@ -192,7 +213,7 @@ export default function Mahagonny() {
   const [extraCards, setExtraCards] = useState(0);
   const [cardCollapsedMap, setCardCollapsedMap] = useState({});
   const [monthCollapsedMap, setMonthCollapsedMap] = useState({});
-  const [calendarCollapsedMap, setCalendarCollapsedMap] = useState({ 11: false, 12: false });
+  const [calendarCollapsedMap, setCalendarCollapsedMap] = useState({ 11: false, 12: false, 1: false });
 
   // 📋 양도 모달
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -221,6 +242,7 @@ export default function Mahagonny() {
     bottomNote: '맘찍 후 디엠 주세요'
   });
 
+  // 🪑 좌석 포맷팅
   const formatSeatInput = (val) => {
     if (!val) return '';
     const clean = val.toUpperCase().replace(/\s+/g, '').replace(/열|번/g, '');
@@ -242,7 +264,6 @@ export default function Mahagonny() {
       }
       setSchedules(defaultInitialData);
     } else {
-      // 💡 기존 저장 데이터에 12월 데이터가 없을 경우 기본 데이터와 병합
       const mergedData = defaultInitialData.map(defaultItem => {
         const found = savedData.find(s => s.id === defaultItem.id);
         return found ? { ...defaultItem, ...found } : defaultItem;
@@ -268,7 +289,7 @@ export default function Mahagonny() {
 
     const savedCalendarCollapsed = await db.get(SETTING_STORE, 'calendarCollapsedMap');
     if (savedCalendarCollapsed) {
-      setCalendarCollapsedMap(savedCalendarCollapsed.value || { 11: false, 12: false });
+      setCalendarCollapsedMap({ 11: false, 12: false, 1: false, ...(savedCalendarCollapsed.value || {}) });
     }
   };
 
@@ -498,7 +519,7 @@ export default function Mahagonny() {
       setExtraCards(0);
       setCardCollapsedMap({});
       setMonthCollapsedMap({});
-      setCalendarCollapsedMap({ 11: false, 12: false });
+      setCalendarCollapsedMap({ 11: false, 12: false, 1: false });
       loadInitialData();
       alert('초기화되었습니다.');
     }
@@ -509,7 +530,7 @@ export default function Mahagonny() {
     setUseCoupon(false);
     setUseNaverCoupon(false);
 
-    const defaultDiscount = (item.date >= "11.03" && item.date <= "11.15") 
+    const defaultDiscount = (item.month === 11 && item.date >= "11.03" && item.date <= "11.15") 
       ? "오픈위크할인 40%" 
       : "재관람할인 30%";
 
@@ -819,6 +840,9 @@ export default function Mahagonny() {
           <a href={THIRD_TICKET_LINK} target="_blank" rel="noopener noreferrer" className="px-3.5 py-2 bg-purple-950/70 hover:bg-purple-900 text-fuchsia-200 rounded-xl text-xs font-bold border border-purple-600/40 transition-all active:scale-95 flex items-center gap-1">
             <span>🎟️</span> 3차
           </a>
+          <a href={FOURTH_TICKET_LINK} target="_blank" rel="noopener noreferrer" className="px-3.5 py-2 bg-purple-950/70 hover:bg-purple-900 text-fuchsia-200 rounded-xl text-xs font-bold border border-purple-600/40 transition-all active:scale-95 flex items-center gap-1">
+            <span>🎟️</span> 4차
+          </a>
           <a href={PROFILE1_LINK} target="_blank" rel="noopener noreferrer" className="px-3.5 py-2 mahagonny-btn-neon rounded-xl text-xs font-black transition-all active:scale-95 flex items-center gap-1">
             <span>🎭</span> 프로필1
           </a>
@@ -971,9 +995,9 @@ export default function Mahagonny() {
         </div>
       </section>
 
-      {/* 3️⃣ [월별 회차 스케줄 - 11월, 12월 표시] */}
+      {/* 3️⃣ [월별 회차 스케줄 - 11월, 12월, 1월] */}
       <main className="w-full flex flex-col gap-5 text-sm mb-5">
-        {[11, 12].map(m => {
+        {[11, 12, 1].map(m => {
           const monthSchedules = filteredSchedules.filter(item => item.month === m);
           if (monthSchedules.length === 0) return null;
           const isMonthCollapsed = Boolean(monthCollapsedMap[m]);
@@ -1080,12 +1104,13 @@ export default function Mahagonny() {
         })}
       </main>
 
-      {/* 🗓️ [월별 캘린더 뷰 - 11월, 12월 표시] */}
+      {/* 🗓️ [월별 캘린더 뷰 - 11월, 12월, 1월] */}
       <section className="w-full flex flex-col gap-4 mb-5">
-        {[11, 12].map(m => {
+        {[11, 12, 1].map(m => {
           const monthSchedules = filteredSchedules.filter(item => item.month === m);
           if (monthSchedules.length === 0) return null;
           const isCalendarCollapsed = Boolean(calendarCollapsedMap[m]);
+          const targetYear = m === 1 ? 2027 : 2026;
 
           return (
             <div key={`cal-section-${m}`} className="mahagonny-card overflow-hidden">
@@ -1114,7 +1139,7 @@ export default function Mahagonny() {
                   </div>
 
                   <div className="grid grid-cols-7 gap-1.5">
-                    {generateCalendarDays(2026, m).map((dayObj) => {
+                    {generateCalendarDays(targetYear, m).map((dayObj) => {
                       if (dayObj.empty) return <div key={dayObj.key} className="h-20 md:h-24 bg-transparent" />;
 
                       const dayShows = monthSchedules.filter(s => s.date === dayObj.dateStr);
