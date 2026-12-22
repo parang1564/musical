@@ -8,6 +8,7 @@ const FIRST_TICKET_LINK = "https://x.com/m_mahagonny/status/2102578699191394393?
 const SECOND_TICKET_LINK = "https://x.com/m_mahagonny/status/2107637035645149509?s=20";
 const THIRD_TICKET_LINK = "https://x.com/m_mahagonny/status/2118207144067760380?a=MszsxAgSJnXlfeu3tnk&s=20";
 const FOURTH_TICKET_LINK = "https://x.com/m_mahagonny/status/2125943485664760243?a=9vPUxjHruigrr3uMZ9c&s=20";
+const FIFTH_TICKET_LINK = "https://x.com/m_mahagonny/status/2132832756564676699?a=M_kPSWDrLWBm37edmqw&s=20";
 const PROFILE1_LINK = "https://x.com/m_mahagonny/status/2097853005722943604?s=20";
 const PROFILE2_LINK = "https://x.com/m_mahagonny/status/2105123865794101315?s=20";
 const REVISIT_BENEFIT_LINK = "https://x.com/m_mahagonny/status/2100842809024823529?s=20";
@@ -158,7 +159,27 @@ const defaultInitialData = [
   { id: 95, month: 1, date: "01.09", day: "토", time: "15:00", actor1: "이진혁", actor2: "정민", chorus: ["김한결", "♣", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
   { id: 96, month: 1, date: "01.09", day: "토", time: "19:00", actor1: "김찬종", actor2: "이종석", chorus: ["김한결", "♣", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
   { id: 97, month: 1, date: "01.10", day: "일", time: "14:00", actor1: "임예진", actor2: "이지연", chorus: ["김한결", "마이삭", "한비", "♥", "박민주"], seat: "", cardTarget: 1 },
-  { id: 98, month: 1, date: "01.10", day: "일", time: "18:00", actor1: "최재웅", actor2: "이율", chorus: ["김한결", "마이삭", "한비", "♥", "박민주"], seat: "", cardTarget: 1 }
+  { id: 98, month: 1, date: "01.10", day: "일", time: "18:00", actor1: "최재웅", actor2: "이율", chorus: ["김한결", "마이삭", "한비", "♥", "박민주"], seat: "", cardTarget: 1 },
+  { id: 99, month: 1, date: "01.12", day: "화", time: "20:00", actor1: "선한국", actor2: "이종석", chorus: ["김한결", "♣", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 100, month: 1, date: "01.13", day: "수", time: "16:00", actor1: "김찬종", actor2: "정민", chorus: ["♠", "마이삭", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 101, month: 1, date: "01.13", day: "수", time: "20:00", actor1: "이진혁", actor2: "온주완", chorus: ["♠", "마이삭", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 102, month: 1, date: "01.14", day: "목", time: "20:00", actor1: "임예진", actor2: "이지연", chorus: ["김한결", "마이삭", "한비", "최민경", "◆"], seat: "", cardTarget: 1 },
+  { id: 103, month: 1, date: "01.15", day: "금", time: "16:00", actor1: "최재웅", actor2: "이율", chorus: ["♠", "마이삭", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 104, month: 1, date: "01.15", day: "금", time: "20:00", actor1: "김찬종", actor2: "온주완", chorus: ["♠", "마이삭", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 105, month: 1, date: "01.16", day: "토", time: "15:00", actor1: "임예진", actor2: "이지연", chorus: ["김한결", "마이삭", "한비", "♥", "박민주"], seat: "", cardTarget: 1 },
+  { id: 106, month: 1, date: "01.16", day: "토", time: "19:00", actor1: "최재웅", actor2: "이율", chorus: ["김한결", "마이삭", "한비", "♥", "박민주"], seat: "", cardTarget: 1 },
+  { id: 107, month: 1, date: "01.17", day: "일", time: "14:00", actor1: "선한국", actor2: "정민", chorus: ["김한결", "마이삭", "★", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 108, month: 1, date: "01.17", day: "일", time: "18:00", actor1: "이진혁", actor2: "이종석", chorus: ["김한결", "마이삭", "★", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 109, month: 1, date: "01.19", day: "화", time: "20:00", actor1: "최재웅", actor2: "정민", chorus: ["김한결", "♣", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 110, month: 1, date: "01.20", day: "수", time: "16:00", actor1: "김찬종", actor2: "이종석", chorus: ["김한결", "마이삭", "한비", "최민경", "◆"], seat: "", cardTarget: 1 },
+  { id: 111, month: 1, date: "01.20", day: "수", time: "20:00", actor1: "임예진", actor2: "이지연", chorus: ["김한결", "마이삭", "★", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 112, month: 1, date: "01.21", day: "목", time: "20:00", actor1: "이진혁", actor2: "온주완", chorus: ["김한결", "마이삭", "한비", "♥", "박민주"], seat: "", cardTarget: 1 },
+  { id: 113, month: 1, date: "01.22", day: "금", time: "16:00", actor1: "선한국", actor2: "이율", chorus: ["♠", "마이삭", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 114, month: 1, date: "01.22", day: "금", time: "20:00", actor1: "김찬종", actor2: "온주완", chorus: ["김한결", "마이삭", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 115, month: 1, date: "01.23", day: "토", time: "15:00", actor1: "임예진", actor2: "이지연", chorus: ["김한결", "마이삭", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 116, month: 1, date: "01.23", day: "토", time: "19:00", actor1: "최재웅", actor2: "이율", chorus: ["김한결", "마이삭", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 117, month: 1, date: "01.24", day: "일", time: "14:00", actor1: "이진혁", actor2: "이종석", chorus: ["김한결", "마이삭", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 },
+  { id: 118, month: 1, date: "01.24", day: "일", time: "18:00", actor1: "선한국", actor2: "정민", chorus: ["김한결", "마이삭", "한비", "최민경", "박민주"], seat: "", cardTarget: 1 }
 ];
 
 // 🪑 링크아트센터 드림1관 실제 배치도 (A~S열)
@@ -842,6 +863,9 @@ export default function Mahagonny() {
           </a>
           <a href={FOURTH_TICKET_LINK} target="_blank" rel="noopener noreferrer" className="px-3.5 py-2 bg-purple-950/70 hover:bg-purple-900 text-fuchsia-200 rounded-xl text-xs font-bold border border-purple-600/40 transition-all active:scale-95 flex items-center gap-1">
             <span>🎟️</span> 4차
+          </a>
+          <a href={FIFTH_TICKET_LINK} target="_blank" rel="noopener noreferrer" className="px-3.5 py-2 bg-purple-950/70 hover:bg-purple-900 text-fuchsia-200 rounded-xl text-xs font-bold border border-purple-600/40 transition-all active:scale-95 flex items-center gap-1">
+            <span>🎟️</span> 5차
           </a>
           <a href={PROFILE1_LINK} target="_blank" rel="noopener noreferrer" className="px-3.5 py-2 mahagonny-btn-neon rounded-xl text-xs font-black transition-all active:scale-95 flex items-center gap-1">
             <span>🎭</span> 프로필1

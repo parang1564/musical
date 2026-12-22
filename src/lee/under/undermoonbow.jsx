@@ -7,6 +7,7 @@ import './underMoonbow.css';
 const POSTER_LINK = "https://x.com/gleam__company/status/2115594464232104054?a=50FgLacZXNkg6ZarrcE&s=20";
 const SEATING_CHART_LINK = "https://x.com/gleam__company/status/2117436603526467591?a=8Oflw5W3vGOOpgZRqzg&s=20";
 const FIRST_TICKET_LINK = "https://x.com/gleam__company/status/2118282231991136549?a=0JhG_EzuWa5xIHckFXo&s=20";
+const SECOND_TICKET_LINK = "https://x.com/gleam__company/status/2129848391119286521?a=cL5i2j9o44OvMXwlMCo&s=20";
 const PROFILE_LINK = "https://x.com/gleam__company/status/2117444493121347998?a=7yR65w_8OlNR08wqIrM&s=20";
 
 // 🎟️ 티켓 정가 및 할인 옵션 데이터 (조기예매 25% 최상단)
@@ -91,7 +92,27 @@ const defaultInitialData = [
   { id: 30, month: 1, date: "1.02", day: "토", time: "14:00", choinha: "김우석", gilmohyun: "김우진", baekgyeonggam: "홍륜희", ichanghwan: "김태오", chorusM: "서예준", chorusF: "유지윤", seat: "", cardTarget: 1 },
   { id: 31, month: 1, date: "1.02", day: "토", time: "18:00", choinha: "차서원", gilmohyun: "이시강", baekgyeonggam: "홍륜희", ichanghwan: "김태오", chorusM: "서예준", chorusF: "유지윤", seat: "", cardTarget: 1 },
   { id: 32, month: 1, date: "1.03", day: "일", time: "14:00", choinha: "이주순", gilmohyun: "김우진", baekgyeonggam: "안유진", ichanghwan: "조현우", chorusM: "김병영", chorusF: "박혜원", seat: "", cardTarget: 1 },
-  { id: 33, month: 1, date: "1.03", day: "일", time: "18:00", choinha: "윤지성", gilmohyun: "이진혁", baekgyeonggam: "안유진", ichanghwan: "조현우", chorusM: "김병영", chorusF: "박혜원", seat: "", cardTarget: 1 }
+  { id: 33, month: 1, date: "1.03", day: "일", time: "18:00", choinha: "윤지성", gilmohyun: "이진혁", baekgyeonggam: "안유진", ichanghwan: "조현우", chorusM: "김병영", chorusF: "박혜원", seat: "", cardTarget: 1 },
+  { id: 34, month: 1, date: "1.05", day: "화", time: "20:00", choinha: "윤지성", gilmohyun: "이진혁", baekgyeonggam: "안유진", ichanghwan: "김태오", chorusM: "김병영", chorusF: "유지윤", seat: "", cardTarget: 1 },
+  { id: 35, month: 1, date: "1.06", day: "수", time: "16:00", choinha: "이주순", gilmohyun: "김우진", baekgyeonggam: "홍륜희", ichanghwan: "조현우", chorusM: "서예준", chorusF: "박혜원", seat: "", cardTarget: 1 },
+  { id: 36, month: 1, date: "1.06", day: "수", time: "20:00", choinha: "김우석", gilmohyun: "강찬", baekgyeonggam: "홍륜희", ichanghwan: "조현우", chorusM: "김병영", chorusF: "박혜원", seat: "", cardTarget: 1 },
+  { id: 37, month: 1, date: "1.07", day: "목", time: "20:00", choinha: "차서원", gilmohyun: "김우진", baekgyeonggam: "안유진", ichanghwan: "김태오", chorusM: "서예준", chorusF: "유지윤", seat: "", cardTarget: 1 },
+  { id: 38, month: 1, date: "1.08", day: "금", time: "16:00", choinha: "윤지성", gilmohyun: "이시강", baekgyeonggam: "홍륜희", ichanghwan: "조현우", chorusM: "김병영", chorusF: "박혜원", seat: "", cardTarget: 1 },
+  { id: 39, month: 1, date: "1.08", day: "금", time: "20:00", choinha: "차서원", gilmohyun: "이진혁", baekgyeonggam: "홍륜희", ichanghwan: "조현우", chorusM: "서예준", chorusF: "박혜원", seat: "", cardTarget: 1 },
+  { id: 40, month: 1, date: "1.09", day: "토", time: "14:00", choinha: "김우석", gilmohyun: "김우진", baekgyeonggam: "안유진", ichanghwan: "김태오", chorusM: "김병영", chorusF: "유지윤", seat: "", cardTarget: 1 },
+  { id: 41, month: 1, date: "1.09", day: "토", time: "18:00", choinha: "차서원", gilmohyun: "이시강", baekgyeonggam: "안유진", ichanghwan: "김태오", chorusM: "김병영", chorusF: "유지윤", seat: "", cardTarget: 1 },
+  { id: 42, month: 1, date: "1.10", day: "일", time: "14:00", choinha: "윤지성", gilmohyun: "김우진", baekgyeonggam: "홍륜희", ichanghwan: "조현우", chorusM: "서예준", chorusF: "박혜원", seat: "", cardTarget: 1 },
+  { id: 43, month: 1, date: "1.10", day: "일", time: "18:00", choinha: "이주순", gilmohyun: "강찬", baekgyeonggam: "홍륜희", ichanghwan: "조현우", chorusM: "서예준", chorusF: "박혜원", seat: "", cardTarget: 1 },
+  { id: 44, month: 1, date: "1.12", day: "화", time: "20:00", choinha: "이주순", gilmohyun: "이진혁", baekgyeonggam: "안유진", ichanghwan: "조현우", chorusM: "김병영", chorusF: "박혜원", seat: "", cardTarget: 1 },
+  { id: 45, month: 1, date: "1.13", day: "수", time: "16:00", choinha: "차서원", gilmohyun: "김우진", baekgyeonggam: "홍륜희", ichanghwan: "김태오", chorusM: "서예준", chorusF: "유지윤", seat: "", cardTarget: 1 },
+  { id: 46, month: 1, date: "1.13", day: "수", time: "20:00", choinha: "김우석", gilmohyun: "김우진", baekgyeonggam: "홍륜희", ichanghwan: "김태오", chorusM: "서예준", chorusF: "유지윤", seat: "", cardTarget: 1 },
+  { id: 47, month: 1, date: "1.14", day: "목", time: "20:00", choinha: "윤지성", gilmohyun: "강찬", baekgyeonggam: "안유진", ichanghwan: "조현우", chorusM: "김병영", chorusF: "유지윤", seat: "", cardTarget: 1 },
+  { id: 48, month: 1, date: "1.15", day: "금", time: "16:00", choinha: "이주순", gilmohyun: "이진혁", baekgyeonggam: "안유진", ichanghwan: "김태오", chorusM: "서예준", chorusF: "박혜원", seat: "", cardTarget: 1 },
+  { id: 49, month: 1, date: "1.15", day: "금", time: "20:00", choinha: "김우석", gilmohyun: "이시강", baekgyeonggam: "안유진", ichanghwan: "김태오", chorusM: "김병영", chorusF: "박혜원", seat: "", cardTarget: 1 },
+  { id: 50, month: 1, date: "1.16", day: "토", time: "14:00", choinha: "차서원", gilmohyun: "강찬", baekgyeonggam: "홍륜희", ichanghwan: "조현우", chorusM: "김병영", chorusF: "박혜원", seat: "", cardTarget: 1 },
+  { id: 51, month: 1, date: "1.16", day: "토", time: "18:00", choinha: "김우석", gilmohyun: "이진혁", baekgyeonggam: "홍륜희", ichanghwan: "조현우", chorusM: "김병영", chorusF: "박혜원", seat: "", cardTarget: 1 },
+  { id: 52, month: 1, date: "1.17", day: "일", time: "14:00", choinha: "차서원", gilmohyun: "이시강", baekgyeonggam: "안유진", ichanghwan: "김태오", chorusM: "서예준", chorusF: "유지윤", seat: "", cardTarget: 1 },
+  { id: 53, month: 1, date: "1.17", day: "일", time: "18:00", choinha: "윤지성", gilmohyun: "강찬", baekgyeonggam: "안유진", ichanghwan: "김태오", chorusM: "서예준", chorusF: "유지윤", seat: "", cardTarget: 1 }
 ];
 
 // 🪑 NOL 서경스퀘어스콘 2관 공식 좌석 배치도 데이터
@@ -847,6 +868,9 @@ export default function UnderMoonbow() {
           </a>
           <a href={FIRST_TICKET_LINK} target="_blank" rel="noopener noreferrer" className="px-4 py-2 btn-neon-tube-red text-xs">
             1차
+          </a>
+          <a href={SECOND_TICKET_LINK} target="_blank" rel="noopener noreferrer" className="px-4 py-2 btn-neon-tube-red text-xs">
+            2차
           </a>
         </div>
       </header>
